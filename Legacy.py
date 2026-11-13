@@ -44,14 +44,15 @@ metaContent = '''\
 	<contentChangeSets itemType="CDataFileMgr__ContentChangeSet" />
 	<dataFiles itemType="CDataFileMgr__DataFile" />
 	<patchFiles />
-</CDataFileMgr__ContentsOfDataFileXml>                     
+</CDataFileMgr__ContentsOfDataFileXml>
 <!--GTAOnlineLinux-->
 '''
 
 def closeSteam() -> None:
 	try:
-		steamPID = subprocess.check_output(['pidof', 'steam'])
-		os.kill(int(steamPID), 15)
+		steamPIDS = subprocess.check_output(['pidof', 'steam']).decode("utf-8").strip().split(" ")
+		for PID in steamPIDS:
+			os.kill(int(PID), 15)
 	except subprocess.CalledProcessError:
 		return
 	while True:
