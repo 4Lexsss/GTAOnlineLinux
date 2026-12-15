@@ -1,25 +1,44 @@
-## requirements
+# GTAOnlineLinux
 
-bash, python, linux
+A script that lets you play GTA Online on Linux.
 
-gta has to be installed through steam
+## Table of contents
 
-this might not work on immutable distros
+- [Overview](#overview)
+- [Installation](#installation)
+- [License](#license)
 
-## Enhanced
+## Overview
 
-install by running this command or download the script manually
+GTAOnlineLinux is a Python script for playing GTA Online on Linux. It comes in two versions, Enhanced and Legacy.
+
+Requirements:
+
+- bash, python and linux
+- GTA installed through Steam
+
+This might not work on immutable distros.
+
+## Installation
+
+Each version can be installed by running its command, or you can download the script manually.
+
+### Enhanced
+
 ```
 python3 -c "$(curl -sS https://raw.githubusercontent.com/WerIstLuka/GTAOnlineLinux/refs/heads/main/Enhanced.py)"
 ```
 
-## Legacy
+### Legacy
 
-install by running this command or download the script manually
 ```
 python3 -c "$(curl -sS https://raw.githubusercontent.com/WerIstLuka/GTAOnlineLinux/refs/heads/main/Legacy.py)"
 ```
 
-## manual installation
+### Manual installation
 
-you can follow [these instructions](./manual.md)
+You can follow [these instructions](./manual.md).
+
+## License
+
+This project is licensed under GPL-3.0. See [LICENSE](LICENSE).
