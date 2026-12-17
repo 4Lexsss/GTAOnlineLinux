@@ -39,6 +39,39 @@ python3 -c "$(curl -sS https://raw.githubusercontent.com/WerIstLuka/GTAOnlineLin
 
 You can follow [these instructions](./manual.md).
 
+### Windows helper scripts
+
+- **`startup.meta`**: GTA Online groups players by the ID inside `startup.meta`.
+A Linux player has to use this file to avoid BattlEye kicks, so a Windows player needs the byte-identical file to be placed in the same session pool.
+
+### Apply
+
+#### Legacy
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -Command "& ([scriptblock]::Create((irm https://raw.githubusercontent.com/WerIstLuka/GTAOnlineLinux/refs/heads/main/windows/apply.ps1))) -Edition Legacy"
+```
+
+#### Enhanced
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -Command "& ([scriptblock]::Create((irm https://raw.githubusercontent.com/WerIstLuka/GTAOnlineLinux/refs/heads/main/windows/apply.ps1))) -Edition Enhanced"
+```
+
+### Revert
+
+#### Legacy
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -Command "& ([scriptblock]::Create((irm https://raw.githubusercontent.com/WerIstLuka/GTAOnlineLinux/refs/heads/main/windows/revert.ps1))) -Edition Legacy"
+```
+
+#### Enhanced
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -Command "& ([scriptblock]::Create((irm https://raw.githubusercontent.com/WerIstLuka/GTAOnlineLinux/refs/heads/main/windows/revert.ps1))) -Edition Enhanced"
+```
+
 ## License
 
 This project is licensed under GPL-3.0. See [LICENSE](LICENSE).
